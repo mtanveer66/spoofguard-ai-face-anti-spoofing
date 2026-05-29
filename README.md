@@ -1,5 +1,35 @@
 # SpoofGuard — AI Face Anti-Spoofing Detection
 
+<!-- recruiter-snapshot:start -->
+## Recruiter Snapshot
+
+**What this shows:** Real-time face anti-spoofing and liveness-detection dashboard for presentation attack detection workflows.
+
+**My role / team role:** Prepared the real-time detection UX, WebSocket/dashboard story, thresholding workflow, and computer-vision case study.
+
+**Public proof:** Screenshots show idle state, live detection, full operator dashboard, and responsive mobile view.
+
+**Tech and implementation areas:**
+- Python/FastAPI-style service
+- OpenCV/computer vision
+- WebSocket streaming
+- Real-time dashboard
+- Liveness detection
+
+**Relevant roles this project supports:**
+- Computer Vision Developer
+- AI Security Developer
+- KYC/Liveness Engineer
+- Full-Stack AI Engineer
+
+## Source Code Access
+
+This is a public case-study repository. The production source code is private because it may contain proprietary business logic, client workflows, credentials, deployment details, or reusable internal implementation patterns. The public repo is intentionally focused on the product, screenshots, workflow, architecture, and evaluation material.
+
+For technical review, we can provide a live demo walkthrough, private repository access under NDA, a code screen-share, architecture review, or redacted implementation samples.
+<!-- recruiter-snapshot:end -->
+
+
 > **Tell a real face apart from a printed photo or replayed video — in real time, from a single webcam frame.**
 
 SpoofGuard is a real-time **face presentation attack detection (PAD)** system. It defends face-based logins, identity verification flows, and access-control systems from spoof attacks where an attacker holds up a printed photo or replays a video of the target user. The detector runs locally, classifies each face per frame, and ships with a modern glassmorphic web UI that streams results from a FastAPI inference backend over WebSockets.
